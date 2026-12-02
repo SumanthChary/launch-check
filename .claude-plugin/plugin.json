@@ -1,0 +1,23 @@
+{
+  "name": "launch-check",
+  "version": "1.0.0",
+  "description": "Pre-launch audit for AI-built apps (Lovable, Bolt, v0, Cursor, Supabase): leaked keys, RLS, webhooks, SEO, legal pages — Launch Score /100 with copy-paste fix prompts.",
+  "author": {
+    "name": "Sumanth Chary",
+    "email": "hello@sumanthdev.me",
+    "url": "https://github.com/SumanthChary"
+  },
+  "homepage": "https://github.com/SumanthChary/launch-check",
+  "repository": "https://github.com/SumanthChary/launch-check",
+  "license": "MIT",
+  "keywords": [
+    "launch",
+    "security",
+    "supabase",
+    "lovable",
+    "vibe-coding",
+    "audit",
+    "seo",
+    "skills"
+  ]
+}

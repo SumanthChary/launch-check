@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="launch-check — Your AI-built app works. Is it safe to launch?">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14110F"/><stop offset="1" stop-color="#1E1915"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4ADE80"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  </defs>
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#bar)"/>
+  <g transform="translate(1085 205)"><circle r="118" fill="none" stroke="#2A231D" stroke-width="22"/><circle r="118" fill="none" stroke="#4ADE80" stroke-width="22" stroke-dasharray="682 742" stroke-linecap="round" transform="rotate(-90)" opacity="0.85"/><text y="18" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#F5F1E8">92</text><text y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#CFC6B8">/100 SHIP IT</text></g>
+  <text x="80" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#4ADE80" letter-spacing="2">A CLAUDE SKILL</text>
+  <text x="80" y="232" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="92" font-weight="800" fill="#F5F1E8">launch-check</text>
+  <text x="80" y="285" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#CFC6B8">Your AI-built app works. Is it safe to launch?</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#F5F1E8">
+    <rect x="80" y="320" rx="18" width="184" height="40" fill="#24201C" stroke="#3A3029"/><text x="93" y="347">service_role?</text><rect x="276" y="320" rx="18" width="123" height="40" fill="#24201C" stroke="#3A3029"/><text x="289" y="347">RLS off?</text><rect x="411" y="320" rx="18" width="135" height="40" fill="#24201C" stroke="#3A3029"/><text x="424" y="347">sk-…leak?</text><rect x="558" y="320" rx="18" width="123" height="40" fill="#24201C" stroke="#3A3029"/><text x="571" y="347">webhook?</text><rect x="693" y="320" rx="18" width="135" height="40" fill="#24201C" stroke="#3A3029"/><text x="706" y="347">og:image?</text>
+  </g>
+</svg>
