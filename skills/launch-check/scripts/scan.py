@@ -239,6 +239,8 @@ EXPOSED_ENV_RE = re.compile(
 def check_exposed_env(p: Project, findings, passes):
     locs = []
     for rel, text in p.iter():
+        if is_test(rel) or is_example(rel):
+            continue
         for m in EXPOSED_ENV_RE.finditer(text):
             if "PUBLISHABLE" in m.group(0):
                 continue
